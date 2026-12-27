@@ -1,0 +1,17 @@
+# scan output / results — never commit real findings
+*.csv
+*.log
+
+# secrets / env files
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

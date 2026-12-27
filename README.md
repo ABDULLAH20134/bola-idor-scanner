@@ -20,7 +20,7 @@ This mirrors what Burp's Autorize/Authorize extensions do, but runs standalone.
 
 ```bash
 pip install requests
-python abc.py          # GUI version
+python bola_scanner_gui.py          # GUI version
 python bola_scanner.py # CLI version
 ```
 
